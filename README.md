@@ -20,6 +20,6 @@ This repository contains all assignment notebooks, data analysis, and code devel
 * [Week 6 Logistic Regression](./week_6_6_01.ipynb)
 * [Week 7 Convolutional Neural Networks](./Week_7_Convolutional_neural_networks.ipynb)
 * [Week 7 Seminar Datasets](./Week_7_Machine_Learning_Modelling_Loan_Status_Prediction.ipynb)
-* [Week 7 Self-attention](./Week_7_7X_self_attention.ipynb)
+* [Week 7 7X Self-attention](./Week_7_7X_self_attention.ipynb)
 * [Week 8 IMDB Dataset w/ Token](./IMDB_dataset_w_Token.ipynb)
 
