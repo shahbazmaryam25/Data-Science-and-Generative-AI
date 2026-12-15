@@ -2,6 +2,7 @@
 This repository contains all assignment notebooks, data analysis, and code developed for the Data Science & Generative AI module.
 
 ## Table of Contents
+* [The fundamentals of Python](./Fundamentals_of_Python.ipynb)
 * [Week 2 Seminar Dataset](./Seminar_Week_2_Dataset.ipynb)
 * [Week 3 Assignment 2](./week_3_2_02.ipynb)
 * [Week 3 Assignment 3](./week_3_2_03.ipynb)
