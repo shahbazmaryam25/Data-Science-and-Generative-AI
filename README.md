@@ -18,5 +18,6 @@ This repository contains all assignment notebooks, data analysis, and code devel
 * [Week 6 Fundamental Math](./week_6_6X_fundamental_math.ipynb)
 * [Week 6 Diabetes dataset](./week_6_6_02.ipynb)
 * [Week 6 Logistic Regression](./week_6_6_01.ipynb)
+* [Week 7 Convolutional Neural Networks](./Week_7_Convolutional_neural_networks.ipynb)
 * [Week 7 Seminar Datasets](./Week_7_Machine_Learning_Modelling_Loan_Status_Prediction.ipynb)
 * [Week 8 IMDB Dataset w/ Token](./IMDB_dataset_w_Token.ipynb)
