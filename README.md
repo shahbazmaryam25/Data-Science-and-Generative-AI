@@ -13,7 +13,7 @@ This repository contains all assignment notebooks, data analysis, and code devel
 * [Week 5 Credit Data](./week_5_5_01.ipynb)
 * [Week 5 Modelling Hackathon](./5_02_modelling_hackathon_students_two_csv.ipynb)
 * [Week 6 Fundamental Math](./week_6_6X_fundamental_math.ipynb)
-* [Week 6 Diabetes dataset](./week_6_6_01.ipynb)
+* [Week 6 Diabetes dataset](./week_6_6_02)
 * [Week 6 Logistic Regression](./week_6_6_01.ipynb)
 * [Week 7 Seminar Datasets](./Week_7_Machine_Learning_Modelling_Loan_Status_Prediction.ipynb)
 * [Week 8 IMDB Dataset w/ Token](./IMDB_dataset_w_Token.ipynb)
