@@ -6,6 +6,7 @@ This repository contains all assignment notebooks, data analysis, and code devel
 * [Week 2 Seminar Dataset](./Seminar_Week_2_Dataset.ipynb)
 * [Week 3 Assignment 2](./week_3_2_02.ipynb)
 * [Week 3 Assignment 3](./week_3_2_03.ipynb)
+* [Week 3 Statistical EDA](./week_3_statistical_EDA.ipynb)
 * [Week 3 Fake Sales Data](./week_3_2_04_fake_sales_xlsx.ipynb)
 * [Week 3 Students CSV](./week_3_2_05_students_csv.ipynb)
 * [Week 4 Decision Trees](./week_4_4_01_decision_trees.ipynb)
